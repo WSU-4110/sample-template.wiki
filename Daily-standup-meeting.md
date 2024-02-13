@@ -1,5 +1,12 @@
 # February 9th, 2024
+### Person A
+- Did: this and that
+- Plan: what and how
+- Issues: so many
 
+### Person B
+
+### Person C:
 
 
 # February 16th, 2024
